@@ -1,0 +1,17 @@
+{
+  "name": "assessment-3",
+  "version": "1.0.0",
+  "description": "Sales report program written in TypeScript",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch report.ts",
+    "start": "tsx report.ts",
+    "check": "tsc --noEmit"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

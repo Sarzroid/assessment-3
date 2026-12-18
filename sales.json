@@ -1,0 +1,12 @@
+[
+  { "item": "Bread",        "quantity": 3,  "priceKobo": 150000, "method": "cash" },
+  { "item": "Indomie",      "quantity": 20, "priceKobo": 40000,  "method": "transfer" },
+  { "item": "Bottled Water","quantity": 12, "priceKobo": 20000,  "method": "pos" },
+  { "item": "Garri",        "quantity": 5,  "priceKobo": 120000, "method": "cash" },
+  { "item": "Sugar",        "quantity": 4,  "priceKobo": 180000, "method": "transfer" },
+  { "item": "Indomie",      "quantity": 15, "priceKobo": 40000,  "method": "cash" },
+  { "item": "Peak Milk",    "quantity": 6,  "priceKobo": 95000,  "method": "pos" },
+  { "item": "Eggs (crate)", "quantity": 2,  "priceKobo": 450000, "method": "transfer" },
+  { "item": "Bottled Water","quantity": 24, "priceKobo": 20000,  "method": "cash" },
+  { "item": "Bread",        "quantity": 2,  "priceKobo": 150000, "method": "pos" }
+]
